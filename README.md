@@ -243,12 +243,21 @@ The database export is provided in the `Database` folder.
 
 
 
-
-
-
 \## 13. Conclusion
 
 
 
 The Universal Accommodation Finder and Rental Management System demonstrates the application of Software Engineering principles in designing and implementing a web-based accommodation and rental management solution.
+
+## Sample Photos
+Copy the `AccommodationFinderUploads` folder into your user home folder
+(on Windows: `C:\Users\<your-name>\`) before running the application.
+
+## Demo Accounts
+| Role   | Email             | Password      |
+|--------|-------------------|---------------|
+| Seeker | seeker1@gmail.com | test12345     |
+| Owner  | testuser@gmail.com| test12345     |
+| Agent  | agent@gmail.com   | test12345     |
+| Admin  | admin@gmail.com   | test12345     |
 
